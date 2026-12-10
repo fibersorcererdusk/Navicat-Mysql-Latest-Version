@@ -1,7 +1,7 @@
 # Navicat Mysql
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Navicat-Mysql-Latest-Version)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Navicat-Mysql-Latest-Version)
+> #### Archive Раsswоrd: `2026`
 
 
 Navicat Mysql is a developer-centric tool designed to accelerate software engineering, streamline database administration, and enhance coding productivity.
